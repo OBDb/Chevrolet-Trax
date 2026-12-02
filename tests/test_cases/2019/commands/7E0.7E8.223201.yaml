@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     TRAX_CURRENT_GEAR_VAR_3: 4
   response: '7E80462320104'
+- expected_values:
+    TRAX_CURRENT_GEAR_VAR_3: 5
+  response: '7E80462320105'
+- expected_values:
+    TRAX_CURRENT_GEAR_VAR_3: 6
+  response: '7E80462320106'

@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.220010|fc=1
 test_cases:
 - expected_values:
-    TRAX_MAF: 1.83
-  response: 7E80562001000B7
+    TRAX_MAF: 1.61
+  response: 7E80562001000A1
 - expected_values:
-    TRAX_MAF: 2.48
-  response: 7E80562001000F8
+    TRAX_MAF: 2.63
+  response: '7E8056200100107'
 - expected_values:
-    TRAX_MAF: 2.65
-  response: '7E8056200100109'
+    TRAX_MAF: 23
+  response: 7E80562001008FC
 - expected_values:
-    TRAX_MAF: 21.25
-  response: 7E805620010084D
+    TRAX_MAF: 30.91
+  response: 7E8056200100C13

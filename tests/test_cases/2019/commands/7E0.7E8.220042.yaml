@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.220042
 test_cases:
 - expected_values:
-    TRAX_M_CTRL_MODULE_V: 14.019
-  response: 7E80562004236C3
+    TRAX_M_CTRL_MODULE_V: 12.276
+  response: 7E8056200422FF4
 - expected_values:
-    TRAX_M_CTRL_MODULE_V: 14.343
-  response: '7E8056200423807'
+    TRAX_M_CTRL_MODULE_V: 12.55
+  response: '7E8056200423106'
 - expected_values:
-    TRAX_M_CTRL_MODULE_V: 14.841
-  response: 7E80562004239F9
+    TRAX_M_CTRL_MODULE_V: 12.799
+  response: 7E80562004231FF
 - expected_values:
     TRAX_M_CTRL_MODULE_V: 14.866
   response: 7E8056200423A12

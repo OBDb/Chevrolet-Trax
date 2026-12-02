@@ -4,5 +4,5 @@ test_cases:
     TRAX_ATF_T_VAR_1: 21
   response: 7E8046219403D
 - expected_values:
-    TRAX_ATF_T_VAR_1: 49
-  response: '7E80462194059'
+    TRAX_ATF_T_VAR_1: 80
+  response: '7E80462194078'
