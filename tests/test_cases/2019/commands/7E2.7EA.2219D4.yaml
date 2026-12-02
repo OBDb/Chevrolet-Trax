@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.2219D4
+test_cases:
+- expected_values:
+    TRAX_CLU_SLIP_C3_RING: 299.75
+  response: 7EA056219D404AF
+- expected_values:
+    TRAX_CLU_SLIP_C3_RING: 705.75
+  response: 7EA056219D40B07
+- expected_values:
+    TRAX_CLU_SLIP_C3_RING: 1023.5
+  response: 7EA056219D40FFE
+- expected_values:
+    TRAX_CLU_SLIP_C3_RING: 4092
+  response: 7EA056219D43FF0
