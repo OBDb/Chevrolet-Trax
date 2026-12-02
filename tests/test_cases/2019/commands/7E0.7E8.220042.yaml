@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220042
+test_cases:
+- expected_values:
+    TRAX_M_CTRL_MODULE_V: 14.019
+  response: 7E80562004236C3
+- expected_values:
+    TRAX_M_CTRL_MODULE_V: 14.343
+  response: '7E8056200423807'
+- expected_values:
+    TRAX_M_CTRL_MODULE_V: 14.841
+  response: 7E80562004239F9
+- expected_values:
+    TRAX_M_CTRL_MODULE_V: 14.866
+  response: 7E8056200423A12

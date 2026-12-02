@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.221991|fc=1
+test_cases:
+- expected_values:
+    TRAX_TC_SLIP_VSS: 3.875
+  response: 7EA05621991001F
+- expected_values:
+    TRAX_TC_SLIP_VSS: 31.25
+  response: 7EA0562199100FA
+- expected_values:
+    TRAX_TC_SLIP_VSS: 98.375
+  response: 7EA056219910313
+- expected_values:
+    TRAX_TC_SLIP_VSS: -25.25
+  response: 7EA05621991FF36

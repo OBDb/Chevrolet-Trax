@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2212C3
+test_cases:
+- expected_values:
+    TRAX_INJECTOR_DUTY_CYCLE_BANK_1: 1.23
+  response: 7E8056212C30052
+- expected_values:
+    TRAX_INJECTOR_DUTY_CYCLE_BANK_1: 4.275
+  response: 7E8056212C3011D
+- expected_values:
+    TRAX_INJECTOR_DUTY_CYCLE_BANK_1: 7.665
+  response: 7E8056212C301FF
