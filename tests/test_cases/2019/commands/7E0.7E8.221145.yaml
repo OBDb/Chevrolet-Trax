@@ -4,5 +4,5 @@ test_cases:
     TRAX_HEATED_OXYGEN_SENS: 0
   response: '7E80462114500'
 - expected_values:
-    TRAX_HEATED_OXYGEN_SENS: 204
-  response: 7E804621145CC
+    TRAX_HEATED_OXYGEN_SENS: 209
+  response: 7E804621145D1

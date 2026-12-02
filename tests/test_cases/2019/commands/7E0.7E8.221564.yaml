@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221564
 test_cases:
 - expected_values:
-    TRAX_AC_HIGH_SIDE_P: 82.82
-  response: '7E80462156429'
+    TRAX_AC_HIGH_SIDE_P: 62.62
+  response: 7E8046215641F
 - expected_values:
-    TRAX_AC_HIGH_SIDE_P: 274.72
-  response: '7E80462156488'
+    TRAX_AC_HIGH_SIDE_P: 282.8
+  response: 7E8046215648C

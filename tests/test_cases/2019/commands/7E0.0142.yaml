@@ -1,14 +1,14 @@
 command_id: 7E0.0142
 test_cases:
 - expected_values:
-    VPWR: 13.372
-  response: 7E8044142343C
+    VPWR: 12.351
+  response: 7E8044142303F
 - expected_values:
-    VPWR: 14.318
-  response: 7E804414237EE
+    VPWR: 12.55
+  response: '7E80441423106'
 - expected_values:
-    VPWR: 14.343
-  response: '7E80441423807'
+    VPWR: 12.799
+  response: 7E804414231FF
 - expected_values:
-    VPWR: 14.742
-  response: '7E80441423996'
+    VPWR: 15.015
+  response: 7E80441423AA7
