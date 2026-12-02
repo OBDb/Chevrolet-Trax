@@ -4,11 +4,11 @@ test_cases:
     TRAX_MAF: 1.61
   response: 7E80562001000A1
 - expected_values:
-    TRAX_MAF: 2.63
-  response: '7E8056200100107'
+    TRAX_MAF: 2.53
+  response: 7E80562001000FD
 - expected_values:
-    TRAX_MAF: 23
-  response: 7E80562001008FC
+    TRAX_MAF: 25.64
+  response: 7E8056200100A04
 - expected_values:
-    TRAX_MAF: 30.91
-  response: 7E8056200100C13
+    TRAX_MAF: 38.99
+  response: 7E8056200100F3B
