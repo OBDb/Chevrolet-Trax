@@ -4,5 +4,5 @@ test_cases:
     TRAX_EOT_CALC: 25
   response: '7E80462115441'
 - expected_values:
-    TRAX_EOT_CALC: 106
-  response: '7E80462115492'
+    TRAX_EOT_CALC: 107
+  response: '7E80462115493'

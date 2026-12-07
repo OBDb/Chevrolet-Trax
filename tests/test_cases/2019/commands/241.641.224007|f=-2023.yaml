@@ -1,0 +1,5 @@
+command_id: 241.641.224007|f=-2023
+test_cases:
+- expected_values:
+    TRAX_TID_RR: 2040655963
+  response: 6410762400779A1F05B
