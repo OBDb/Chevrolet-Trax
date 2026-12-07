@@ -1,0 +1,5 @@
+command_id: 241.641.225006|f=-2023
+test_cases:
+- expected_values:
+    TRAX_TP_FR_241: 253
+  response: 641056250060FD0
