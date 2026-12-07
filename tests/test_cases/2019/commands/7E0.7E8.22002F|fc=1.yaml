@@ -4,5 +4,5 @@ test_cases:
     TRAX_FLI: 6.27451
   response: 7E80462002F10
 - expected_values:
-    TRAX_FLI: 20.39216
-  response: 7E80462002F34
+    TRAX_FLI: 99.60784
+  response: 7E80462002FFE
