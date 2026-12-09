@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    TRAX_TRANS_P: 5600
+  response: 7EA0562286215E0
+- expected_values:
+    TRAX_TRANS_P: 8834
+  response: 7EA056228622282

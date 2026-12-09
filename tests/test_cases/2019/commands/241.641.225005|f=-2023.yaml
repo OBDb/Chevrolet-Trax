@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     TRAX_TP_FL_241: 244.75
   response: 641056250050F4C
+- expected_values:
+    TRAX_TP_FL_241: 247.5
+  response: 641056250050F78
