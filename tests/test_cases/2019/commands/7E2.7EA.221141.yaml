@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.221141
+test_cases:
+- expected_values:
+    TRAX_IGN_V_V2: 13.9
+  response: 7EA046211418B

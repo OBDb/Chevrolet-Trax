@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222810
+test_cases:
+- expected_values:
+    TRAX_THROTTLE_POS_CALC_V2: 0
+  response: '7E80462281000'
+- expected_values:
+    TRAX_THROTTLE_POS_CALC_V2: 11.37255
+  response: 7E8046228101D
+- expected_values:
+    TRAX_THROTTLE_POS_CALC_V2: 15.29412
+  response: '7E80462281027'

@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221154
 test_cases:
 - expected_values:
-    TRAX_EOT_CALC: 25
-  response: '7E80462115441'
+    TRAX_EOT_CALC: 24
+  response: '7E80462115440'
 - expected_values:
     TRAX_EOT_CALC: 107
   response: '7E80462115493'
