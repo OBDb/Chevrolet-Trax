@@ -7,6 +7,14 @@ test_cases:
     TRAX_TP_FL_241: 239.25
   response: 641056250050EF4
 - expected_values:
+    TRAX_TP_FL_241: 239.25
+  response: |-
+    641056250050EF4
+    641056290F8796A
+- expected_values:
+    TRAX_TP_FL_241: 242
+  response: 641056250050F20
+- expected_values:
     TRAX_TP_FL_241: 244.75
   response: 641056250050F4C
 - expected_values:
