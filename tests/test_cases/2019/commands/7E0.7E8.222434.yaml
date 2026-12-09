@@ -1,17 +1,14 @@
 command_id: 7E0.7E8.222434
 test_cases:
 - expected_values:
-    TRAX_ECM_AXLE_TQ_DRIVER_REQ: -120
-  response: 7E805622434578E
+    TRAX_ECM_AXLE_TQ_DRIVER_REQ: -215
+  response: 7E805622434572F
 - expected_values:
-    TRAX_ECM_AXLE_TQ_DRIVER_REQ: -43
-  response: 7E80562243457DB
+    TRAX_ECM_AXLE_TQ_DRIVER_REQ: -12
+  response: 7E80562243457FA
 - expected_values:
-    TRAX_ECM_AXLE_TQ_DRIVER_REQ: 105
-  response: 7E805622434586F
-- expected_values:
-    TRAX_ECM_AXLE_TQ_DRIVER_REQ: 350
-  response: '7E8056224345964'
+    TRAX_ECM_AXLE_TQ_DRIVER_REQ: -6
+  response: '7E8056224345800'
 - expected_values:
     TRAX_ECM_AXLE_TQ_DRIVER_REQ: 818
   response: 7E8056224345B38

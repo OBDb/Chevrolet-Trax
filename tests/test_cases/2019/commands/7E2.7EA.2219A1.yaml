@@ -1,5 +1,20 @@
 command_id: 7E2.7EA.2219A1
 test_cases:
 - expected_values:
+    TRAX_GEAR_RAT_V2: 0
+  response: 7EA046219A100
+- expected_values:
+    TRAX_GEAR_RAT_V2: 92
+  response: 7EA046219A15C
+- expected_values:
+    TRAX_GEAR_RAT_V2: 149
+  response: 7EA046219A195
+- expected_values:
+    TRAX_GEAR_RAT_V2: 189
+  response: 7EA046219A1BD
+- expected_values:
+    TRAX_GEAR_RAT_V2: 193
+  response: 7EA046219A1C1
+- expected_values:
     TRAX_GEAR_RAT_V2: 255
   response: 7EA046219A1FF

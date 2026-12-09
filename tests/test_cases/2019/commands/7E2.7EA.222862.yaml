@@ -1,8 +1,32 @@
 command_id: 7E2.7EA.222862
 test_cases:
 - expected_values:
+    TRAX_TRANS_P: 4400
+  response: 7EA056228621130
+- expected_values:
+    TRAX_TRANS_P: 4631
+  response: 7EA056228621217
+- expected_values:
     TRAX_TRANS_P: 5600
   response: 7EA0562286215E0
 - expected_values:
+    TRAX_TRANS_P: 5947
+  response: 7EA05622862173B
+- expected_values:
+    TRAX_TRANS_P: 8064
+  response: 7EA056228621F80
+- expected_values:
+    TRAX_TRANS_P: 8139
+  response: 7EA056228621FCB
+- expected_values:
     TRAX_TRANS_P: 8834
   response: 7EA056228622282
+- expected_values:
+    TRAX_TRANS_P: 9600
+  response: 7EA056228622580
+- expected_values:
+    TRAX_TRANS_P: 9956
+  response: 7EA0562286226E4
+- expected_values:
+    TRAX_TRANS_P: 11153
+  response: 7EA056228622B91

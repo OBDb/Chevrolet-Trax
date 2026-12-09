@@ -6,3 +6,24 @@ test_cases:
 - expected_values:
     TRAX_OUTPUT_SHFT_SPD_V2: 1.25
   response: 7EA05621942053C
+- expected_values:
+    TRAX_OUTPUT_SHFT_SPD_V2: 2.25
+  response: 7EA0562194209DC
+- expected_values:
+    TRAX_OUTPUT_SHFT_SPD_V2: 2.5
+  response: 7EA056219420AAA
+- expected_values:
+    TRAX_OUTPUT_SHFT_SPD_V2: 3.75
+  response: 7EA056219420FA0
+- expected_values:
+    TRAX_OUTPUT_SHFT_SPD_V2: 4.25
+  response: 7EA0562194211C1
+- expected_values:
+    TRAX_OUTPUT_SHFT_SPD_V2: 4.5
+  response: 7EA056219421291
+- expected_values:
+    TRAX_OUTPUT_SHFT_SPD_V2: 9.75
+  response: 7EA056219422743
+- expected_values:
+    TRAX_OUTPUT_SHFT_SPD_V2: 17
+  response: 7EA0562194244BA
