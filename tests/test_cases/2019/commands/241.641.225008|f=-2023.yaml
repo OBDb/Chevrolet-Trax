@@ -1,6 +1,9 @@
 command_id: 241.641.225008|f=-2023
 test_cases:
 - expected_values:
+    TRAX_TP_RL_241: 239.25
+  response: 641056250080EF4
+- expected_values:
     TRAX_TP_RL_241: 242
   response: 641056250080F20
 - expected_values:
