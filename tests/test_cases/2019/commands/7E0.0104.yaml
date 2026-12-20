@@ -12,5 +12,10 @@ test_cases:
     LOAD_PCT: 0
   response: '7E803410400'
 - expected_values:
+    LOAD_PCT: 20
+  response: |-
+    7E803410433
+    7E80762346D00000000
+- expected_values:
     LOAD_PCT: 100
   response: 7E8034104FF
