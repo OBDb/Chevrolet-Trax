@@ -9,8 +9,8 @@ test_cases:
     ECT: 97
   response: '7E8 03 41 05 89 '
 - expected_values:
-    ECT: 18
-  response: 7E80341053A
+    ECT: 17
+  response: '7E803410539'
 - expected_values:
     ECT: 103
   response: 7E80341058F

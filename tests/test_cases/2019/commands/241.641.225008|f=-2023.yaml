@@ -24,3 +24,9 @@ test_cases:
 - expected_values:
     TRAX_TP_RL_241: 255.75
   response: 641056250080FFC
+- expected_values:
+    TRAX_TP_RL_241: 258.5
+  response: '641056250081028'
+- expected_values:
+    TRAX_TP_RL_241: 261.25
+  response: '641056250081054'
