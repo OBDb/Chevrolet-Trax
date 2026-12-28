@@ -4,8 +4,8 @@ test_cases:
     TRAX_BP_ACT: 0
   response: 7E8056220E30000
 - expected_values:
-    TRAX_BP_ACT: 28.14
-  response: 7E8056220E30AFE
+    TRAX_BP_ACT: 17.91
+  response: 7E8056220E306FF
 - expected_values:
     TRAX_BP_ACT: 82.07
   response: 7E8056220E3200F
