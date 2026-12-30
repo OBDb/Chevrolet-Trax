@@ -7,5 +7,10 @@ test_cases:
     TRAX_M_CTRL_MODULE_V: 12.799
   response: 7E80562004231FF
 - expected_values:
+    TRAX_M_CTRL_MODULE_V: 14.467
+  response: |-
+    7E8056200423883
+    7E8056224720000
+- expected_values:
     TRAX_M_CTRL_MODULE_V: 14.866
   response: 7E8056200423A12
