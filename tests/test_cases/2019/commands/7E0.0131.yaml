@@ -23,10 +23,10 @@ test_cases:
     7E80441312F5E
     7E8046200462D
 - expected_values:
-    CLR_DIST: 12544
-  response: '7E80441313100'
-- expected_values:
     CLR_DIST: 12772
   response: |-
     7E804413131E4
     7E80462247900
+- expected_values:
+    CLR_DIST: 12800
+  response: '7E80441313200'
